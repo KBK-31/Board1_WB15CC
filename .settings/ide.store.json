@@ -1,0 +1,10 @@
+{
+  "source": {
+    "sourceType": "STM32CubeMX"
+  },
+  "board": "NUCLEO-WB15CC",
+  "device": "STM32WB15CCU6",
+  "core": "Cortex-M4",
+  "order": 0,
+  "toolchain": "GCC"
+}
